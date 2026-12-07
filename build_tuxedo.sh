@@ -22,7 +22,7 @@ TUXEDO_DRIVERS_VERSION="4.25.2-1.fc43"   # must be >= 4.24 for the 7.x kernels (
 # dbus/udev shipped directly, desktop file renamed), which is exactly why the
 # TCC section installs the RPM instead of copying dist-data files. Do not go
 # back below 3.1.0 without reworking that section again.
-TCC_VERSION="3.1.3"
+TCC_VERSION="3.1.4"
 YT6801_COMMIT="36bfc255f1ad7fc1796652612a4f10e7487d4c82"
 
 # ============================================================
