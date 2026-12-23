@@ -23,7 +23,7 @@ FROM ghcr.io/ublue-os/${SOURCE_IMAGE}:${SOURCE_TAG}
 ### 4. TUXEDO MODIFICATIONS
 COPY tuxedo.repo /etc/yum.repos.d/tuxedo.repo
 COPY fixtuxedo /usr/bin/fixtuxedo
-COPY fixtuxedo.service /etc/systemd/system/fixtuxedo.service
+COPY fixtuxedo.service /usr/lib/systemd/system/fixtuxedo.service
 COPY 99-tuxedo-optimize.conf /usr/lib/dracut/dracut.conf.d/99-tuxedo-optimize.conf
 COPY openrgb.service /usr/lib/systemd/user/openrgb.service
 COPY tuxedo-resume-fix /usr/libexec/tuxedo-resume-fix
